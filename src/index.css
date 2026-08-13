@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white text-onyx-900 antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .btn-gold {
+    @apply bg-gold-400 text-onyx-900 font-semibold px-6 py-3 rounded-lg hover:bg-gold-500 transition-all duration-200 inline-flex items-center gap-2;
+  }
+  .btn-outline {
+    @apply border-2 border-gold-400 text-gold-400 font-semibold px-6 py-3 rounded-lg hover:bg-gold-400 hover:text-onyx-900 transition-all duration-200 inline-flex items-center gap-2;
+  }
+  .btn-dark {
+    @apply bg-onyx-900 text-white font-semibold px-6 py-3 rounded-lg hover:bg-onyx-700 transition-all duration-200 inline-flex items-center gap-2;
+  }
+  .card-hover {
+    @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-xl;
+  }
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-gold-400 focus:border-transparent bg-white text-onyx-900 placeholder-gray-400 transition-all duration-200;
+  }
+  .section-title {
+    @apply font-serif text-3xl md:text-4xl font-semibold text-onyx-900;
+  }
+  .gold-divider {
+    @apply w-16 h-0.5 bg-gold-400 mb-6;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #d4af37; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #b8961e; }
+
+/* Range input styling */
+input[type='range'] {
+  -webkit-appearance: none;
+  height: 4px;
+  border-radius: 2px;
+  background: #e5e7eb;
+  outline: none;
+}
+input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #d4af37;
+  cursor: pointer;
+}
